@@ -125,7 +125,8 @@ note.save_to_file()
 ## 5. Файловая структура
 ```
 /project
-│── bot.py
+│── project.py
+│── project_final.py 
 │── users.csv         # chat_id,name,age
 │── notes_dd.csv      # chat_id,text,deadline,note_id
 └── notes_wo_dd.csv   # chat_id,text,note_id
@@ -138,7 +139,7 @@ note.save_to_file()
 | Сервис | Назначение |
 |--------|------------|
 | Telegram Bot API | Взаимодействие с ботом |
-| NASA APOD | Фото дня из космоса |
+| NASA APOD | Ежедневный список с задачами |
 
 ### 📚 Библиотеки
 - `telebot` - работа с Telegram API
